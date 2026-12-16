@@ -1,0 +1,12 @@
+{
+  "asr": {
+    "split_target_seconds": 110,
+    "providers": {
+      "deepseek": {"kind":"multipart","endpoint":"https://api.deepseek.com/v1/tools/asr","max_seconds":118},
+      "mimo": {"base":"https://api.xiaomimimo.com/v1","model":"mimo-v2.5-asr","language":"auto","max_base64_mb":9}
+    }
+  },
+  "llm": {"base":"https://api.deepseek.com","model":"deepseek-flash"},
+  "calendar": "",
+  "reminders": ""
+}
